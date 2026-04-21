@@ -1,0 +1,49 @@
+[[plugin.deps]]
+use = "yazi-rs/plugins:lsar"
+rev = "da5b695"
+hash = "9b7f411a30f9cd7e3c7c1ca2481dc59f"
+
+[[plugin.deps]]
+use = "yazi-rs/plugins:piper"
+rev = "da5b695"
+hash = "c18f81680f7a74ab052fcd68d7cfc8e9"
+
+[[plugin.deps]]
+use = "yazi-rs/plugins:chmod"
+rev = "da5b695"
+hash = "a285fecddd072a4688417a66aefb646"
+
+[[plugin.deps]]
+use = "yazi-rs/plugins:jump-to-char"
+rev = "da5b695"
+hash = "2aada555b792eb4d44dd267097957577"
+
+[[plugin.deps]]
+use = "yazi-rs/plugins:smart-enter"
+rev = "da5b695"
+hash = "c3f5c63722344045822f121efe2d2553"
+
+[[plugin.deps]]
+use = "yazi-rs/plugins:full-border"
+rev = "da5b695"
+hash = "b16b6e08085a3dfec72335415e4c83ed"
+
+[[plugin.deps]]
+use = "yazi-rs/plugins:toggle-pane"
+rev = "da5b695"
+hash = "e24c3fe3f4e8eadb66f9cd41da6c9e58"
+
+[[plugin.deps]]
+use = "yazi-rs/plugins:sudo-demo"
+rev = "da5b695"
+hash = "234116aefb2c1dde586aa614b7c475c6"
+
+[[plugin.deps]]
+use = "yazi-rs/plugins:vcs-files"
+rev = "da5b695"
+hash = "acf6a7a0ab35fdebc7fd936f0c679139"
+
+[[flavor.deps]]
+use = "Chromium-3-Oxide/everforest-medium"
+rev = "0158f0f"
+hash = "12476d3a676e4bab76acfde26847da6c"

@@ -1,0 +1,6 @@
+"$schema" = "https://yazi-rs.github.io/schemas/yazi.json"
+
+# Preview only common text/code files here. Everything else falls back to Yazi defaults.
+[[plugin.prepend_previewers]]
+url = "*.{txt,md,markdown,org,rst,json,jsonc,yaml,yml,toml,ini,cfg,conf,lua,vim,ps1,psm1,psd1,cmd,bat,sh,zsh,fish,py,rb,js,ts,jsx,tsx,c,h,cpp,hpp,rs,go,java,kt,swift,css,scss,sass,less,html,xml,sql,csv,tsv,log}"
+run = 'piper -- pwsh.exe -NoLogo -NoProfile -File "C:/Users/v8475/AppData/Roaming/yazi/config/preview.ps1" "$1"'
